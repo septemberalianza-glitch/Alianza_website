@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About Me Page</title>
+  <style>
+    body {
+      background-color: #f3e8ff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      color: #581c87;
+    }
+
+    .navbar {
+      background-color: #ffffff;
+      padding: 15px;
+      border-bottom: 3px solid #d8b4fe;
+    }
+
+    button {
+      background-color: #ffffff;
+      color: #7e22ce;
+      border: 2px solid #c084fc;
+      padding: 10px 22px;
+      margin: 5px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #a855f7;
+      color: #ffffff;
+      border: 2px solid #a855f7;
+    }
+
+    .poster-card {
+      background-color: #faf5ff;
+      width: 85%;
+      max-width: 750px;
+      margin: 30px auto;
+      padding: 30px;
+      border-radius: 30px;
+      border: 4px solid #ffffff;
+    }
+
+    .top-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      background-color: #e9d5ff;
+      padding: 25px;
+      border-radius: 25px;
+      margin-bottom: 20px;
+    }
+
+    .intro-text {
+      flex: 1;
+      min-width: 250px;
+      padding-right: 15px;
+    }
+
+    .intro-text small {
+      color: #7e22ce;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .intro-text h1 {
+      color: #6b21a8;
+      font-size: 30px;
+      margin: 5px 0 12px 0;
+    }
+
+    .intro-text p {
+      margin: 6px 0;
+      font-size: 15px;
+    }
+
+    .profile-pic {
+      width: 190px;
+      height: 190px;
+      border-radius: 95px;
+      border: 6px solid #ffffff;
+      object-fit: cover;
+    }
+
+    .middle-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .info-box {
+      flex: 1;
+      min-width: 250px;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 22px;
+      border: 2px solid #d8b4fe;
+      text-align: left;
+    }
+
+    .info-box h2 {
+      color: #7e22ce;
+      font-size: 18px;
+      margin-top: 0;
+      border-bottom: 2px dashed #e9d5ff;
+      padding-bottom: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0 0;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <a href="index.html"><button>HOME</button></a>
+    <a href="about.html"><button>ABOUT ME</button></a>
+    <a href="contact.html"><button>CONTACT ME</button></a>
+  </div>
+
+  <div class="poster-card">
+
+    <div class="top-grid">
+      <div class="intro-text">
+        <small>HELLO, MY NAME IS</small>
+        <h1>Sept Ember C. Alianza</h1>
+        <p><b>AGE:</b> 15 Years Old</p>
+        <p><b>ADDRESS:</b> Blk. 16, Lot 5, Ruiz Village, Brgy. San Antonio, Agdao, Davao City</p>
+        <p><b>TALENT:</b> Singing</p>
+      </div>
+      <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
+    </div>
+
+    <div class="middle-grid">
+      <div class="info-box">
+        <h2>HOBBIES</h2>
+        <ul>
+          <li>Playing guitar</li>
+          <li>Listening to music</li>
+          <li>Cooking</li>
+          <li>Watching Chinese Dramas</li>
+        </ul>
+      </div>
+
+      <div class="info-box">
+        <h2>LIFE MOTTO</h2>
+        <p>Just because it's <b>hard</b> doesn't mean you <b>can't</b>.</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
